@@ -4,6 +4,14 @@
 
 ## 在做的三件事
 
+### 寻裳 AiNeed
+
+AI 私人形象定制：基于用户画像（体型/肤色/风格/场合）做穿搭推荐，用 GLM 多模态生成虚拟试衣效果图。
+NestJS + React Native 的 monorepo，后端（认证/商品/订单/AI 造型会话）、移动端主流程、
+Python AI 服务层都在仓库里，328 次提交。目前暂停，暂停原因写在仓库 README 的现状段里。
+
+[仓库](https://github.com/yry1816186-pixel/AiNeed) · TypeScript / Python · NestJS + RN monorepo
+
 ### FAR-Lab
 
 给做研究的人用的工作台。输入一个问题，它去 OpenAlex / arXiv / CrossRef / EuropePMC 取真实文献，
@@ -12,7 +20,7 @@
 设计上守一条线：模型只负责提语义，ID、校验、裁决、溯源交给确定性代码。
 实验跑不了的时候，它登记一份预注册协议然后等人，不会假装跑过。
 
-[仓库](https://github.com/yry1816186-pixel/FAR-Lab) · TypeScript / Python · 12 阶段流水线 · 288 个测试文件
+[仓库](https://github.com/yry1816186-pixel/FAR-Lab) · TypeScript / Python · 12 阶段流水线 · 288 个测试文件 · CI 全绿
 
 ### job-hater
 
@@ -20,15 +28,7 @@
 这个工具反着来：经历必须能溯源到你确认过的原文，匹配结论要给依据和不确定性，
 「已投递」只在你亲手确认后生效。数据全部存在本机，没有账号、没有遥测。
 
-[仓库](https://github.com/yry1816186-pixel/job-hater) · Python · CLI / Web / MCP / 浏览器扩展四端
-
-### robot-forge-dsh
-
-把「我想要一个机器人」变成买得到、造得出、跑得起来、可发布的完整项目。
-模型说「做完了」不算数，要过六道机器门：结构检查、设计核算、
-真跑命令取退出码、需求覆盖率、独立盲审、发布评分。
-
-[仓库](https://github.com/yry1816186-pixel/robot-forge-dsh) · 12 个工具 · 12 类形态配方 · 2 个可跑通蓝本
+[仓库](https://github.com/yry1816186-pixel/job-hater) · Python · CLI / Web / MCP / 浏览器扩展四端 · CI 全绿
 
 ## 一点判断
 
@@ -37,7 +37,7 @@
 
 ## 其他
 
-早期做过硬件（ESP32 桌宠，已归档）和一个 AI 穿搭产品。
-桌宠项目保留下来是因为硬件确实打通过，代码与接线记录还有参考价值。
+- **robot-forge-dsh** — 把「我想要一个机器人」变成可买、可造、可验证的完整项目，模型说「做完了」要过六道机器门。绑定 DeepSeek Harness 平台。
+- **DaShan** — 早期硬件尝试（ESP32 桌宠），已归档。保留是因为硬件确实打通过了。
 
 想聊 AI 产品，开 issue 就行。
