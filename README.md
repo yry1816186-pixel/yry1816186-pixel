@@ -1,29 +1,13 @@
-# 袁荣岳
+### 项目
 
-环境设计在读，2026 年主要在做 AI 应用。仓库里有的还在改，有的已经停了。
+**FAR-Lab** — 科研工作台：文献检索 → 可证伪假设 → 可复现研究包。TypeScript / Python，288 tests，CI green。[repo](https://github.com/yry1816186-pixel/FAR-Lab)
 
-## 还在弄的
+**job-hater** — 本地求职管理，CLI / Web / MCP / 浏览器插件四端。Python。[repo](https://github.com/yry1816186-pixel/job-hater)
 
-**FAR-Lab** — 科研工作台。给一个问题，它去 OpenAlex、arXiv、CrossRef 抓真文献，出几条互相能打架的假设，再拼一个别人能重跑的研究包。
+**Silo** — 本地模型待办助手，桌面端。Python。核心功能完成，未打包发布。
 
-做这个最花时间的不是让模型写得好，是让它别编。文献编号、结论能不能成立，这些我不让它自己说，交给代码去查。实验跑不了就挂着等人，不假装跑过。
+**AiNeed** — AI 穿搭 App，NestJS + React Native + Python 服务层。2026.04 暂停。[repo](https://github.com/yry1816186-pixel/AiNeed)
 
-288 个测试文件，CI 是绿的。[仓库](https://github.com/yry1816186-pixel/FAR-Lab)
+**robot-forge-dsh** — DeepSeek Harness 插件，把硬件需求拆成可买、可造、可验的步骤。
 
-**job-hater** — 找工作的工具，自己天天用。岗位抓下来排队，每个匹配分后面得跟着依据；简历里写的话要能对上你确认过的原文；投不投是你自己点，它不代发。数据都在本机，没有账号。
-
-九个平台的 CI 都过。[仓库](https://github.com/yry1816186-pixel/job-hater)
-
-**Silo** — 桌面上的待办助手，本地模型读消息流，不联网。核心功能写完了就停了，现在能跑，但没打包。
-
-## 停了的
-
-**寻裳 AiNeed** — AI 穿搭：建个画像，推荐衣服，再生成试衣图。做了四个月，328 次提交，NestJS 后端、React Native App、Python 的 AI 服务层都写了。停在 API 额度和支付上，代码没删，还在仓库里。
-
-**DaShan** — ESP32 桌宠，2026 年 2 月做的，八天写完就搁那儿了。已归档。硬件那部分真打通过，留着当记录。
-
-**robot-forge-dsh** — DeepSeek Harness 的插件，把「我想要个机器人」拆成能买、能造、能验的步骤。绑那个平台，别人不一定装得上。
-
----
-
-邮箱 yry_1816186@163.com
+**DaShan** — ESP32 桌宠，已归档。
